@@ -1,0 +1,171 @@
+A variable represents a value stored in the computer’s memory.
+Every statement in Java ends with a semicolon (;), known as the statement terminator.
+Java source programs are case sensitive
+
+Programming errors can be categorized into three types: syntax errors, runtime errors,
+and logic errors. Errors reported by a compiler are called syntax errors or compile
+errors. Runtime errors are errors that cause a program to terminate abnormally. Logic
+errors occur when a program does not perform the way it was intended to.
+
+Every class is compiled into a separate bytecode file that has the same name as the class
+and ends with the .class extension.	
+
+The Java source file name must match the public class name in the program. Java source
+code files must end with the .java extension.
+
+Java is platform independent, meaning that you can write a program once and run it on
+any computer
+
+A program written in a high-level language is called a source program.
+
+A compiler is a software program that translates the source program into a machine-
+language program.
+
+The machine language is a set of primitive instructions built into every computer
+
+A memory unit is an ordered sequence of bytes
+
+A bit is a binary digit 0 or 1
+
+A byte is a sequence of 8 bits
+
+ELEMENTARY PROGRAMMING
+
+A variable represents a value stored in the computer’s memory.
+
+the real numbers are also called floating-point numbers.
+
+you can use the keyword double to declare a floating-point variable.
+
+ This method of reviewing how a program works is called tracing a program.Tracing programs are helpful for understanding how programs work, and they are
+useful tools for finding errors in programs.
+
+The plus sign (+) has two meanings: one for addition and the other for concatenating (com-
+bining) strings.
+
+A string cannot cross lines in the source code. Thus, the following statement would
+result in a compile error
+
+Reading input from the console enables the program to accept input from the user.
+
+Java uses System.out to refer to the standard output device and System.in to the
+standard input device.
+
+An object may invoke its methods.To invoke a method on
+an object is to ask the object to perform a task.
+
+There are two types of import statements: specific import and wildcard import. 
+
+The wildcard import imports all the classes in a package by using the asterisk as the
+wildcard. 
+
+IDENTIFIERS
+
+Identifiers are the names that identify the elements such as classes, methods, and
+variables in a program.
+Identifiers are for naming variables, methods, classes, and other items in a program
+
+VARIABLES
+
+Variables are used to represent values that may be changed in the program.
+
+Variables are for representing data of a certain type. To use a variable, you declare it by
+telling the compiler its name as well as what type of data it can store.
+The variable declaration tells the compiler to allocate appropriate memory space for the variable based on its data type.
+
+
+If variables are of the same type, they can be declared together, as follows:datatype variable1, variable2, ..., variablen;
+int i, j, k;
+
+Variables often have initial values. You can declare a variable and initialize it in one step.
+int count = 1;
+int i = 1, j = 2;
+
+The scope of a variable is the part of the program where the variable can be referenced..
+
+
+ASSIGNMENT STATEMENTS AND EXPRESSIONS:
+
+An assignment statement designates a value for a variable. 
+
+In Java, the equal sign (=) is used as the assignment operator.
+variable = expression;
+int y = 1; // Assign 1 to variable y
+
+To assign a value to a variable, you must place the variable name to the left of the assign-
+ment operator. 
+
+i = j = k = 1;
+which is equivalent to
+k = 1;
+j = k;
+i = j;
+
+
+NAMED CONATANTS:
+
+A named constant is an identifier that represents a permanent value.
+The value of a variable may change during the execution of a program, but a named con-
+stant, or simply constant, represents permanent data that never changes.
+
+final datatype CONSTANTNAME = value;
+
+The word final is a Java keyword for declaring a constant.
+
+NAMING CONVENTIONS:
+
+Sticking with the Java naming conventions makes your programs easy to read and
+avoids errors.
+
+NUMERIC TYPE:
+
+Java has six numeric types for integers and floating-point numbers with operators +,
+-, *, /, and %
+
+Java provides eight primitive data types for
+numeric values, characters, and Boolean values. byte, short, int, long, float, double.
+Java uses two types for floating-point numbers: float and double. 
+
+double is known as double precision.
+Remainder is very useful in programming. 
+
+Exponent Operations:
+
+The pow method is defined in the Math class in the Java API. 
+ 
+Math.pow(2, 3));
+
+LITERAL:
+
+A literal is a constant value that appears directly in a program.
+
+By default, an integer literal is a decimal integer number. To denote a binary integer
+literal, use a leading 0b or 0B (zero B), to denote an octal integer literal, use a leading
+0 (zero), and to denote a hexadecimal integer literal, use a leading 0x or 0X (zero X).
+For example,
+
+
+A special syntax is used to write scientific notation numbers. For example, 1.23456 * 10 2 is
+written as 1.23456E2 or 1.23456E+2 and 1.23456 * 10-2 as 1.23456E-2. E (or e) repre-
+sents an exponent and can be in either lowercase or uppercase
+
+45_ or _45 is incorrect. The underscore must be placed between two digits.
+
+Java expressions are evaluated in the same way as arithmetic expressions.
+
+parentheses
+
+
+You can invoke System.currentTimeMillis() to return the current time
+Greenwich Mean Time) _GMT
+
+
+The operators +, -, *, /, and % can be combined with the assignment operator to form
+augmented operators.
+
+The += is called the addition assignment operator.
+x /= 4 + 5.5 * 1.5;
+x = x / (4 + 5.5 * 1.5);
+
+The increment operator (++) and decrement operator (– –) are for incrementing and
+decrementing a variable by 1.  (56)....
